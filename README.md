@@ -16,4 +16,4 @@ Here are some ideas to get you started:
 --> 
 - 🔭 I’m currently studying
 - 🌱 I’m currently learning basic Love2D and Lua
-- ⚡ Fun fact: Monicaa
+- ⚡ Fun fact: No!
