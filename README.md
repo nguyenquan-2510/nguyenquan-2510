@@ -17,3 +17,5 @@ Here are some ideas to get you started:
 - 🔭 I’m currently studying
 - 🌱 I’m currently learning basic Love2D and Lua
 - ⚡ Fun fact: No!
+
+[![nguyenquan-2510's GitHub stats](https://gitshine.com/card/nguyenquan-2510)](https://gitshine.com/stats/nguyenquan-2510)
